@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Epross</string>
+    <string name="title_tasks">Tareas de Campo</string>
+    <string name="title_inventory">Inventario de Insumos</string>
+    <string name="title_weather">Clima Local</string>
+    <string name="title_analytics">Analítica de Costos</string>
+    <string name="title_profile">Perfil del Usuario</string>
+</resources>
